@@ -1,0 +1,111 @@
+2026-03-17 12:43:33 - Checkout accessed
+Request method: POST
+POST data: Array
+(
+    [product_id] => prod_UAGTkn51QCVgLD
+    [product_name] => KD 18
+    [product_price] => 85
+)
+
+Creating checkout session for product: KD 18 (85)
+Stripe API Error: You must have a valid head office address to enable automatic tax calculation in test mode.  Visit https://dashboard.stripe.com/test/settings/tax to update it.
+
+2026-03-17 12:43:36 - Checkout accessed
+Request method: POST
+POST data: Array
+(
+    [product_id] => prod_UAGSB0snqB4YtI
+    [product_name] => Kai 3
+    [product_price] => 120
+)
+
+Creating checkout session for product: Kai 3 (120)
+Stripe API Error: You must have a valid head office address to enable automatic tax calculation in test mode.  Visit https://dashboard.stripe.com/test/settings/tax to update it.
+
+2026-03-17 12:43:40 - Checkout accessed
+Request method: POST
+POST data: Array
+(
+    [product_id] => prod_UAGSB0snqB4YtI
+    [product_name] => Kai 3
+    [product_price] => 120
+)
+
+Creating checkout session for product: Kai 3 (120)
+Stripe API Error: You must have a valid head office address to enable automatic tax calculation in test mode.  Visit https://dashboard.stripe.com/test/settings/tax to update it.
+
+2026-03-17 12:43:42 - Checkout accessed
+Request method: POST
+POST data: Array
+(
+    [product_id] => prod_UAGRXeSXCu1rCM
+    [product_name] => ANT 3
+    [product_price] => 92
+)
+
+Creating checkout session for product: ANT 3 (92)
+Stripe API Error: You must have a valid head office address to enable automatic tax calculation in test mode.  Visit https://dashboard.stripe.com/test/settings/tax to update it.
+
+2026-03-17 12:43:52 - Checkout accessed
+Request method: POST
+POST data: Array
+(
+    [product_id] => prod_UAGSB0snqB4YtI
+    [product_name] => Kai 3
+    [product_price] => 120
+)
+
+Creating checkout session for product: Kai 3 (120)
+Stripe API Error: You must have a valid head office address to enable automatic tax calculation in test mode.  Visit https://dashboard.stripe.com/test/settings/tax to update it.
+
+2026-03-17 12:44:52 - Checkout accessed
+Request method: POST
+POST data: Array
+(
+    [product_id] => prod_UAGSB0snqB4YtI
+    [product_name] => Kai 3
+    [product_price] => 120
+)
+
+Creating checkout session for product: Kai 3 (120)
+Stripe API Error: You must have a valid head office address to enable automatic tax calculation in test mode.  Visit https://dashboard.stripe.com/test/settings/tax to update it.
+
+2026-03-17 12:46:12 - Checkout accessed
+Request method: POST
+POST data: Array
+(
+    [product_id] => prod_UAGSB0snqB4YtI
+    [product_name] => Kai 3
+    [product_price] => 120
+)
+
+Creating checkout session for product: Kai 3 (120)
+Checkout session created successfully: cs_test_a1uKX2B1ZXQEI4VZYzg0cxyCNym4mCbfH2AJja6GmSfKAbSX5A7nQifi34
+Redirecting to: https://checkout.stripe.com/c/pay/cs_test_a1uKX2B1ZXQEI4VZYzg0cxyCNym4mCbfH2AJja6GmSfKAbSX5A7nQifi34#fidnandhYHdWcXxpYCc%2FJ2FgY2RwaXEnKSdkdWxOYHwnPyd1blpxYHZxWjA0UUdwQmpBbV11aVIybXB1PXVgdWpTQ0JvQTR1YUBjRDxMTE9EM3Q1TmdobFZdU3dIcEZoc2FtSV1qVzRXZGJ0NlVicVxJbDYySGJ9VXxfcE59U1F9SE5sNTVzRm9ydFxTbicpJ2N3amhWYHdzYHcnP3F3cGApJ2dkZm5id2pwa2FGamlqdyc%2FJyZjY2NjY2MnKSdpZHxqcHFRfHVgJz8ndmxrYmlgWmxxYGgnKSdga2RnaWBVaWRmYG1qaWFgd3YnP3F3cGB4JSUl
+
+2026-03-17 12:46:47 - Checkout accessed
+Request method: POST
+POST data: Array
+(
+    [product_id] => prod_UAGRDQCMJELo3G
+    [product_name] => Sabrina 3
+    [product_price] => 75
+)
+
+Creating checkout session for product: Sabrina 3 (75)
+Checkout session created successfully: cs_test_a1yQszjVhxkDjaN8awNe6Xdi83YVctuIiMMB2yuYd59cJbLtqDw4Iq7mj2
+Redirecting to: https://checkout.stripe.com/c/pay/cs_test_a1yQszjVhxkDjaN8awNe6Xdi83YVctuIiMMB2yuYd59cJbLtqDw4Iq7mj2#fidnandhYHdWcXxpYCc%2FJ2FgY2RwaXEnKSdkdWxOYHwnPyd1blpxYHZxWjA0UUdwQmpBbV11aVIybXB1PXVgdWpTQ0JvQTR1YUBjRDxMTE9EM3Q1TmdobFZdU3dIcEZoc2FtSV1qVzRXZGJ0NlVicVxJbDYySGJ9VXxfcE59U1F9SE5sNTVzRm9ydFxTbicpJ2N3amhWYHdzYHcnP3F3cGApJ2dkZm5id2pwa2FGamlqdyc%2FJyZjY2NjY2MnKSdpZHxqcHFRfHVgJz8ndmxrYmlgWmxxYGgnKSdga2RnaWBVaWRmYG1qaWFgd3YnP3F3cGB4JSUl
+
+2026-03-17 12:53:26 - Checkout accessed
+Request method: POST
+POST data: Array
+(
+    [product_id] => prod_UAGQsLH6vIU8vf
+    [product_name] => Lebron 23
+    [product_price] => 105
+)
+
+Creating checkout session for product: Lebron 23 (105)
+Checkout session created successfully: cs_test_a1fFBeHKhsq3ioNjMACYinJ9MYXJ6R5fM30IKLn2a3qQYuLECcwKOZyhEv
+Redirecting to: https://checkout.stripe.com/c/pay/cs_test_a1fFBeHKhsq3ioNjMACYinJ9MYXJ6R5fM30IKLn2a3qQYuLECcwKOZyhEv#fidnandhYHdWcXxpYCc%2FJ2FgY2RwaXEnKSdkdWxOYHwnPyd1blpxYHZxWjA0UUdwQmpBbV11aVIybXB1PXVgdWpTQ0JvQTR1YUBjRDxMTE9EM3Q1TmdobFZdU3dIcEZoc2FtSV1qVzRXZGJ0NlVicVxJbDYySGJ9VXxfcE59U1F9SE5sNTVzRm9ydFxTbicpJ2N3amhWYHdzYHcnP3F3cGApJ2dkZm5id2pwa2FGamlqdyc%2FJyZjY2NjY2MnKSdpZHxqcHFRfHVgJz8ndmxrYmlgWmxxYGgnKSdga2RnaWBVaWRmYG1qaWFgd3YnP3F3cGB4JSUl
+
